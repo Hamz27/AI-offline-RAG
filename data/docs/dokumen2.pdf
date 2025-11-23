@@ -1,0 +1,84 @@
+Manual Teknis Sistem Smart Agriculture Berbasis Sensor IoT
+1. Gambaran Umum
+
+Sistem Smart Agriculture berbasis IoT dirancang untuk meningkatkan efisiensi produksi pertanian dengan memanfaatkan sensor lingkungan, aktuator otomatis, dan analitik data real-time. Dokumen ini menjelaskan spesifikasi teknis, arsitektur sistem, protokol komunikasi, serta metodologi pemrosesan data untuk integrasi ke platform AI agentic atau sistem RAG.
+
+2. Komponen Sistem
+2.1 Sensor Lingkungan
+
+Sistem menggunakan beberapa sensor utama:
+
+Sensor kelembapan tanah (kapasitif, akurasi ±3%)
+
+Sensor suhu dan kelembapan udara (DHT22)
+
+Sensor intensitas cahaya (LDR/TSL2561)
+
+Sensor pH tanah digital
+
+Sensor kecepatan angin mini (anemometer aluminium)
+
+Semua sensor terhubung ke microcontroller ESP32 melalui protokol I2C dan ADC.
+
+2.2 Aktuator Otomatis
+
+Aktuator mencakup:
+
+Pompa air 12V untuk irigasi otomatis
+
+Katup solenoid ¾ inci
+
+Kipas sirkulasi udara untuk greenhouse
+
+Sistem penyemprotan pupuk mikro
+
+Aktuator dikendalikan menggunakan relay solid-state untuk umur komponen lebih panjang.
+
+3. Arsitektur Sistem
+
+Sistem menggunakan model distributed edge processing yaitu sebagian data diproses di level perangkat (edge node) sebelum dikirim ke server pusat. Setiap node terdiri dari unit ESP32 dengan modul WiFi dan LoRa untuk lokasi yang jauh dari jaringan.
+
+Data dikirim ke gateway utama menggunakan LoRaWAN kemudian diteruskan ke server melalui MQTT encrypted (TLS 1.3). Server melakukan pengumpulan data, normalisasi, dan penyimpanan ke database time-series seperti InfluxDB.
+
+4. Proses Pemrosesan Data
+4.1 Data Preprocessing
+
+Sebelum data digunakan untuk model analitik, sistem melakukan:
+
+Filter moving average
+
+Deteksi nilai anomali
+
+Kalibrasi sensor harian
+
+Normalisasi 0–1 untuk input model AI
+
+4.2 Model Prediksi
+
+Model AI menggunakan:
+
+Random Forest untuk prediksi kelembapan tanah
+
+Model LSTM untuk proyeksi kebutuhan air (interval 24 jam)
+
+KNN untuk prediksi anomali jamur tanaman
+
+Output model digunakan untuk mengatur aktuator secara otomatis.
+
+5. Antarmuka Sistem
+
+Antarmuka dashboard menampilkan:
+
+Grafik kelembapan tanah real-time
+
+Log aktivitas aktuator
+
+Heatmap intensitas cahaya per jam
+
+Status baterai perangkat edge
+
+Pengguna dapat menyesuaikan batas ambang otomatisasi.
+
+6. Kesimpulan
+
+Sistem Smart Agriculture berbasis IoT dapat meningkatkan produktivitas 20–30% melalui otomasi berbasis data. Dokumentasi ini dapat digunakan sebagai referensi teknis untuk pengembangan sistem serupa atau integrasi dengan modul RAG untuk memudahkan retrieval dokumentasi.

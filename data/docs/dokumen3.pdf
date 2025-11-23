@@ -1,0 +1,65 @@
+Studi Kasus Implementasi Manajemen Risiko Proyek Infrastruktur Jalan Tol
+1. Pendahuluan
+
+Proyek pembangunan jalan tol skala besar memerlukan manajemen risiko yang ketat untuk memastikan ketepatan biaya, waktu, dan kualitas konstruksi. Studi ini menganalisis implementasi manajemen risiko pada proyek jalan tol fiktif “Tol Nusantara Timur” sepanjang 120 km yang dibangun pada periode 2023–2025.
+
+2. Identifikasi Risiko
+
+Beberapa kategori risiko yang ditemukan:
+
+Risiko teknis — kondisi tanah labil, risiko longsor, kualitas material.
+
+Risiko finansial — fluktuasi harga semen, baja, dan BBM.
+
+Risiko regulasi — perubahan standar keselamatan konstruksi.
+
+Risiko sosial — pembebasan lahan dan relokasi warga.
+
+Risiko cuaca — curah hujan ekstrem mempengaruhi progres konstruksi.
+
+3. Analisis Risiko
+
+Metode yang digunakan termasuk:
+
+FMEA (Failure Mode and Effects Analysis)
+
+Monte Carlo Simulation untuk estimasi biaya
+
+Risk Matrix 5×5 untuk penentuan prioritas
+
+Hasilnya menunjukkan bahwa risiko cuaca dan risiko pembebasan lahan memiliki dampak terbesar terhadap timeline.
+
+4. Mitigasi dan Strategi
+4.1 Mitigasi Risiko Teknis
+
+Penggunaan geotextile pada area rawan longsor
+
+Inspeksi material masuk secara berkala
+
+Pengujian kompaksi tanah intensif
+
+4.2 Mitigasi Risiko Finansial
+
+Kontrak harga material jangka panjang
+
+Cadangan biaya tambahan sebesar 11% dari total anggaran
+
+4.3 Mitigasi Risiko Sosial
+
+Sosialisasi kepada masyarakat
+
+Program kompensasi dan pemulihan ekonomi lokal
+
+4.4 Manajemen Waktu
+
+Penjadwalan ulang pekerjaan saat musim hujan
+
+Peningkatan jumlah alat berat pada segmen prioritas
+
+5. Evaluasi Hasil
+
+Proyek berhasil diselesaikan dengan deviasi biaya +4.3% dan keterlambatan 1.1 bulan dibandingkan rencana awal. Faktor mitigasi dianggap efektif karena mampu menahan risiko cuaca ekstrem pada 2024 yang menyebabkan penurunan produktivitas hingga 37% di beberapa segmen.
+
+6. Kesimpulan
+
+Pendekatan manajemen risiko terstruktur terbukti meningkatkan stabilitas anggaran dan jadwal proyek. Studi ini dapat dijadikan bahan uji coba RAG karena kaya akan detail teknis, alur risiko, serta struktur informasi hierarkis.
